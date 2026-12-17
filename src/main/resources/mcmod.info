@@ -1,0 +1,10 @@
+[
+{
+  "modid": "shadowmod",
+  "name": "Shadow Mod",
+  "description": "Adds Shadow Sword, Shadow Armor and Shadow Knight.",
+  "version": "1.0",
+  "mcversion": "1.12.2",
+  "authorList": ["You"]
+}
+]
